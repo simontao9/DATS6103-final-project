@@ -9,19 +9,19 @@ Of the NHL Skaters who’s NHL careers ended in 2022 or earlier, can a model pre
 2. 6103_python_markdown.ipynb
 
 ## In this Repository you will find:
-**1. EDA notebooks of the NHL dataset**
+1. EDA notebooks of the NHL dataset
     - initial_eda.ipynb
     - merged_data_eda1.ipynb
     - merged_data_eda_AR.ipynb
-**2. Model notebooks of possible different models to use for our final project**
+2. Model notebooks of possible different models to use for our final project
     - approach1_SMOTE.ipynb
     - approach2_oversampling.ipynb
     - approach2_oversampling copy.ipynb
     - Random_forest.ipynb
-**3. README file (This current file)**
-**4. The dataset we used**
+3. README file (This current file)
+4. The dataset we used
     - Dataset
-**5. Draft of the final report**
+5. Draft of the final report
     - 6103_final_report.ipynb
-**6. Meta Data from this repo**
+6. Meta Data from this repository
     - .DS_Store 
