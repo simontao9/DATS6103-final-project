@@ -20,7 +20,7 @@ Of the NHL Skaters who’s NHL careers ended in 2022 or earlier, can a model pre
     - Random_forest.ipynb
 3. README file (This current file)
 4. The dataset we used
-    - Dataset
+    - Dataset (GOALIES.csv)
 5. Draft of the final report
     - 6103_final_report.ipynb
 6. Meta Data from this repository
