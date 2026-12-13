@@ -10,17 +10,17 @@ Of the NHL Skaters who’s NHL careers ended in 2022 or earlier, can a model pre
 
 ## In this Repository you will find:
 1. EDA notebooks of the NHL dataset
-  - initial_eda.ipynb
-  - merged_data_eda1.ipynb
-  - merged_data_eda_AR.ipynb
+    - initial_eda.ipynb
+    - merged_data_eda1.ipynb
+    - merged_data_eda_AR.ipynb
 2. Model notebooks of possible different models to use for our final project
-  - approach1_SMOTE.ipynb
-  - approach2_oversampling.ipynb
-  - approach2_oversampling copy.ipynb
-  - Random_forest.ipynb
+    - approach1_SMOTE.ipynb
+    - approach2_oversampling.ipynb
+    - approach2_oversampling copy.ipynb
+    - Random_forest.ipynb
 3. README file (This current file)
 4. The dataset we used
-  - Dataset
-  - .DS_Store
+    - Dataset
+    - .DS_Store
 5. Draft of the final report
-  - 6103_final_report.ipynb
+    - 6103_final_report.ipynb
